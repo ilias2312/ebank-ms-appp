@@ -35,3 +35,26 @@ build/
 log.txt
 *.log
 .env
+
+### Secrets : ne jamais commiter ###
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.properties
+application-local.yml
+application-secret*.properties
+application-secret*.yml
+**/src/main/resources/application-*.local.*
+
+### Sauvegardes et fichiers temporaires ###
+*.bak
+*.zip
+ebank-frontend-src-backup/
+.gitignore.bak
+
+### Frontend Angular ###
+ebank-frontend/node_modules/
+ebank-frontend/dist/
+ebank-frontend/.angular/
